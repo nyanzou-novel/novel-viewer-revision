@@ -11,7 +11,7 @@
 
 ## 操作動画
 
-YouTube「猫蔵の創作工房」の操作動画：__YOUTUBE_URL__
+YouTube「猫蔵の創作工房」の操作動画：https://www.youtube.com/watch?v=HbPo3Lp7ZSk
 
 ## 読書ビューワーの仕様
 
